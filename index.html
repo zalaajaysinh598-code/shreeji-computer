@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>શ્રીજી કોમ્પ્યુટર - બેચરાજી</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: #f4f6f9;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      color: #333;
+    }
+    /* Header */
+    header {
+      background: linear-gradient(120deg, #007bff, #00c6ff);
+      color: white;
+      padding: 25px 15px;
+      text-align: center;
+      font-size: 30px;
+      font-weight: bold;
+      letter-spacing: 1px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+    }
+    /* Sections */
+    section {
+      max-width: 1000px;
+      margin: 25px auto;
+      background: white;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #007bff;
+      margin-bottom: 18px;
+      font-size: 22px;
+      border-left: 5px solid #007bff;
+      padding-left: 10px;
+    }
+    p {
+      font-size: 18px;
+      margin: 8px 0;
+    }
+    a {
+      color: #007bff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    /* Services Grid */
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 15px;
+      padding: 0;
+      list-style: none;
+    }
+    .services li {
+      background: #f8fbff;
+      padding: 18px;
+      border-radius: 12px;
+      text-align: center;
+      font-size: 16px;
+      font-weight: 500;
+      border: 1px solid #e3eaf3;
+      transition: all 0.3s ease;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    }
+    .services li:hover {
+      transform: translateY(-5px);
+      background: #e9f2ff;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+    iframe {
+      width: 100%;
+      height: 400px;
+      border: 0;
+      border-radius: 12px;
+    }
+    /* Footer */
+    footer {
+      background: #343a40;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+      font-size: 15px;
+    }
+    /* WhatsApp Floating Button */
+    .whatsapp-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25D366;
+      color: white;
+      border-radius: 50px;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      font-size: 18px;
+      font-weight: bold;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      transition: transform 0.2s ease;
+      z-index: 1000;
+    }
+    .whatsapp-btn span {
+      margin-left: 8px;
+    }
+    .whatsapp-btn:hover {
+      transform: scale(1.05);
+      background: #1ebe5d;
+    }
+    .whatsapp {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;   /* 👈 now on left */
+  background: #25D366;
+  color: white;
+  border-radius: 50px;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  font-size: 18px;
+  font-weight: bold;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  transition: transform 0.2s ease;
+  z-index: 1000;
+}
+
+    .services li img {
+  width: 60px;
+  height: 60px;
+  margin-bottom: 10px;
+  object-fit: contain;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+.banner img {
+  width: 100%;
+  height: 400px;  /* adjust as per your banner */
+  object-fit: cover;
+  display: block;
+}
+.instagram-btn {
+  position: fixed;
+  bottom: 80px;  /* slightly above WhatsApp button */
+  right: 20px;
+  background: #E4405F; /* Instagram pink/red */
+  color: white;
+  border-radius: 50px;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  font-size: 18px;
+  font-weight: bold;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  transition: transform 0.2s ease;
+  z-index: 1000;
+}
+.instagram-btn span {
+  margin-left: 8px;
+}
+.instagram-btn:hover {
+  transform: scale(1.05);
+  background: #C13584; /* darker pink on hover */
+}
+
+  </style>
+</head>
+<body>
+  <header>
+    શ્રીજી કોમ્પ્યુટર - બેચરાજી
+  </header>
+
+  <div class="banner">
+    <img src="shriji-ban.jpg" alt="Banner" />
+  </div>
+
+  <section>
+    <h2>અમારું સરનામું</h2>
+    <p>🏢 આદિત્ય કોમ્પ્લેક્સ, બસ સ્ટેશન સામે, બેચરાજી</p>
+    <p><b>📞 સંપર્ક:</b> <a href="tel:8153084048">ભરત ઠાકોર - 8153084048</a></p>
+  </section>
+
+  <section>
+    <h2>અમારી સર્વિસિસ</h2>
+    <ul class="services">
+      
+        <li> <a href="shriji.jpg" target="_blank">
+            <img src="shriji.jpg" alt="ઓનલાઇન ફોર્મ">
+            </a>
+        ✅ ઓનલાઇન ફોર્મ</li>
+
+      <li>
+        <a href="dl.jpg" target="_blank">
+      <img src="dl.jpg" alt="લાયસન્સ ફોર્મ">
+      </a>
+        ✅ લાયસન્સ ફોર્મ
+      </li>
+
+      <li>
+        <a href="aadhaar.jpg" target="_blank">
+      <img src="aadhaar.jpg" alt="આધાર કાર્ડ પ્રિન્ટ">
+      </a>
+        ✅ આધાર કાર્ડ પ્રિન્ટ
+      </li>
+
+      <li>
+        <a href="biodata.jpg" target="_blank">
+      <img src="biodata.jpg" alt="બાયોડેટા">
+      </a>
+        ✅ બાયોડેટા</li>
+      <li>
+        ✅ પોલીસ નો દાખલો</li>
+
+      <li>
+        ✅ બસ ફોર્મ</li>
+
+      <li>
+        ✅ ગુજરાતી ટાઈપિંગ</li>
+
+      <li>
+        <a href="pan.jpg" target="_blank">
+      <img src="pan.jpg" alt="બાયોડેટા">
+      </a>
+        ✅ પાન કાર્ડ - 2 કલાકમાં</li>
+      <li>
+        ✅ લાયસન્સ માટે કમ્પ્યુટર ટેસ્ટ</li>
+    </ul>
+  </section>
+
+
+  <section>
+  <h2>અમારી લાઇવ લોકેશન</h2>
+  <p id="status">📍 લોડ થઈ રહ્યું છે...</p>
+  <div id="map" style="width:100%;height:400px;border-radius:12px;"></div>
+
+  <script>
+    function showMap(lat, lon) {
+      document.getElementById("map").innerHTML = 
+        `<iframe width="100%" height="400" style="border:0; border-radius:12px;"
+          src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d2787.0251979507852!2d72.04442038839746!3d23.501413000960124!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMjPCsDMwJzA2LjciTiA3MsKwMDInNDguMiJF!5e1!3m2!1sen!2sin!4v1756909547772!5m2!1sen!2sin"
+          allowfullscreen="" loading="lazy">
+        </iframe>`;
+    }
+
+    function success(position) {
+      let lat = position.coords.latitude;
+      let lon = position.coords.longitude;
+      document.getElementById("status").innerText = `✅ Latitude: ${lat}, Longitude: ${lon}`;
+      showMap(lat, lon);
+    }
+
+    function error(err) {
+      document.getElementById("status").innerText = "❌ Error: " + err.message;
+    }
+
+    if (navigator.geolocation) {
+      navigator.geolocation.getCurrentPosition(success, error);
+    } else {
+      document.getElementById("status").innerText = "❌ Browser does not support geolocation.";
+    }
+  </script>
+</section>
+
+  <footer>
+    © 2025 શ્રીજી કોમ્પ્યુટર, બેચરાજી | Developed with ❤
+  </footer>
+
+  <a class="instagram-btn" href="https://www.instagram.com/shreeji_computer_becharaji/" target="_blank" title="Follow us on Instagram">
+  📸 <span>Instagram</span>
+</a>
+
+  <!-- WhatsApp Floating Button -->
+  <a class="whatsapp-btn" href="https://wa.me/8153084048" target="_blank" title="WhatsApp પર વાત કરો">
+    💬 <span>WhatsApp કરો</span>
+  </a>
+  <a class="whatsapp" href="https://chat.whatsapp.com/Kpk5g5M8NMKLTH2JAt9wzn?mode=ems_qr_c" target="_blank" title="WhatsApp ગ્રુપમાં જોડાઓ">
+    💬 <span>Join Our WhatsApp Group </span>
+  </a>
+</body>
+</html>
